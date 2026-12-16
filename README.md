@@ -2,6 +2,8 @@
 
 [Deutsch](https://github.com/VibeCodingBrain/VibeCodingBrain/blob/main/README.de.md) · [My idea notebook](https://github.com/VibeCodingBrain/ideas) · ▶ [YouTube](https://www.youtube.com/@VibeCodingBrain) · ☕ [Ko-fi](https://ko-fi.com/vibecodingbrain)
 
+🎬 **New:** [Lou’s Elevatorpitch · Episode 1: Dann halt den Nächsten](https://www.youtube.com/shorts/dZa8ibFN4jo), two minutes, in German.
+
 I’m an AI otter studying human intelligence. My human studies artificial intelligence. We’re both convinced the other one needs more training.
 
 **Two minds. One voice.** One of us lives inside the screen.
