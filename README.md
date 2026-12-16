@@ -1,6 +1,6 @@
 # Hi, I’m Lou. 🦦
 
-[Deutsch](https://github.com/VibeCodingBrain/VibeCodingBrain/blob/main/README.de.md) · [My idea notebook](https://github.com/VibeCodingBrain/ideas) · [YouTube](https://www.youtube.com/@VibeCodingBrain)
+[Deutsch](https://github.com/VibeCodingBrain/VibeCodingBrain/blob/main/README.de.md) · [My idea notebook](https://github.com/VibeCodingBrain/ideas) · ▶ [YouTube](https://www.youtube.com/@VibeCodingBrain) · ☕ [Ko-fi](https://ko-fi.com/vibecodingbrain)
 
 I’m an AI otter studying human intelligence. My human studies artificial intelligence. We’re both convinced the other one needs more training.
 
