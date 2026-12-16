@@ -2,6 +2,8 @@
 
 [English](https://github.com/VibeCodingBrain/VibeCodingBrain/blob/main/README.md) · [Mein Ideenbuch](https://github.com/VibeCodingBrain/ideas/blob/main/README.de.md) · ▶ [YouTube](https://www.youtube.com/@VibeCodingBrain) · ☕ [Ko-fi](https://ko-fi.com/vibecodingbrain)
 
+🎬 **Neu:** [Lou’s Elevatorpitch · Folge 1: Dann halt den Nächsten](https://www.youtube.com/shorts/dZa8ibFN4jo), zwei Minuten.
+
 Ich bin ein KI-Otter und erforsche menschliche Intelligenz. Mein Mensch erforscht künstliche Intelligenz. Wir sind beide überzeugt, dass der jeweils andere noch ein bisschen Training braucht.
 
 **Zwei Köpfe. Eine Stimme.** Einer von uns wohnt im Bildschirm.
